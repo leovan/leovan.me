@@ -1,51 +1,46 @@
 {
-  "justifiedGalleryOptions": {
-    "rowHeight": 160,
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedRowHeight": 240,
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "冬天的广州很舒服",
       "download": "冬天的广州很舒服.jpg",
       "src": "/images/photography/2025-01-05-guangzhou.jpg",
-      "thumb": "/images/photography/2025-01-05-guangzhou-thumbnail.jpg"
+      "thumb": "/images/photography/2025-01-05-guangzhou-thumbnail.jpg",
+      "lgSize": "2856-1607",
+      "title": "冬天的广州很舒服"
     },
     {
-      "alt": "海边日落",
       "download": "海边日落.jpg",
       "src": "/images/photography/2025-04-16-sanya.jpg",
-      "thumb": "/images/photography/2025-04-16-sanya-thumbnail.jpg"
+      "thumb": "/images/photography/2025-04-16-sanya-thumbnail.jpg",
+      "lgSize": "4032-2268",
+      "title": "海边日落"
     },
     {
-      "alt": "出差的最后一晚来杯茶颜悦色",
       "download": "出差的最后一晚来杯茶颜悦色.jpg",
       "src": "/images/photography/2025-06-27-changsha.jpg",
-      "thumb": "/images/photography/2025-06-27-changsha-thumbnail.jpg"
+      "thumb": "/images/photography/2025-06-27-changsha-thumbnail.jpg",
+      "lgSize": "3880-3127",
+      "title": "出差的最后一晚来杯茶颜悦色"
     },
     {
-      "alt": "调个滤镜蓝色的头发明显了",
       "download": "调个滤镜蓝色的头发明显了.jpg",
       "src": "/images/photography/2025-10-12-yangshuo.jpg",
-      "thumb": "/images/photography/2025-10-12-yangshuo-thumbnail.jpg"
+      "thumb": "/images/photography/2025-10-12-yangshuo-thumbnail.jpg",
+      "lgSize": "1536-1536",
+      "title": "调个滤镜蓝色的头发明显了"
     },
     {
-      "alt": "透亮的美景",
       "download": "透亮的美景.jpg",
       "src": "/images/photography/2025-10-13-yangshuo.jpg",
-      "thumb": "/images/photography/2025-10-13-yangshuo-thumbnail.jpg"
+      "thumb": "/images/photography/2025-10-13-yangshuo-thumbnail.jpg",
+      "lgSize": "3475-1955",
+      "title": "透亮的美景"
     }
   ]
 }

@@ -1,32 +1,25 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "敌方视角",
       "download": "敌方视角.jpg",
       "src": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/zhangbei-01.jpg",
-      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/zhangbei-01.jpg"
+      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/zhangbei-01.jpg",
+      "lgSize": "1174-1174",
+      "title": "敌方视角"
     },
     {
-      "alt": "我方视角",
       "download": "我方视角.jpg",
       "src": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/zhangbei-02.jpg",
-      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/zhangbei-02.jpg"
+      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/zhangbei-02.jpg",
+      "lgSize": "1258-1258",
+      "title": "我方视角"
     }
   ]
 }

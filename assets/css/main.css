@@ -194,7 +194,7 @@
   }
 
   p {
-    @apply text-justify overflow-hidden;
+    @apply overflow-hidden;
 
     line-break: loose;
     margin-top: var(--spacing-p-margin-y);
@@ -421,6 +421,10 @@
 
     @variant lg {
       margin-left: var(--spacing-menu-left);
+    }
+
+    > p {
+      @apply text-justify;
     }
   }
 

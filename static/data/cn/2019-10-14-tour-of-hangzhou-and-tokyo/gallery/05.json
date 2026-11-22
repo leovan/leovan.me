@@ -1,38 +1,32 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "晴空塔",
       "download": "晴空塔.jpg",
       "src": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-1.jpg",
-      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-1.jpg"
+      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-1.jpg",
+      "lgSize": "667-1000",
+      "title": "晴空塔"
     },
     {
-      "alt": "晴空塔",
       "download": "晴空塔.jpg",
       "src": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-2.jpg",
-      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-2.jpg"
+      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-2.jpg",
+      "lgSize": "1000-667",
+      "title": "晴空塔"
     },
     {
-      "alt": "晴空塔",
       "download": "晴空塔.jpg",
       "src": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-3.jpg",
-      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-3.jpg"
+      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/tokyo-skytree-3.jpg",
+      "lgSize": "667-1000",
+      "title": "晴空塔"
     }
   ]
 }

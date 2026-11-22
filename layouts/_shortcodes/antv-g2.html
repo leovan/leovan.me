@@ -5,7 +5,16 @@
     type="text/css"
     href="/css/_shortcodes/antv.css"
   />
-  <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/@antv/g2@{{ $.Site.Params.g2Version }}/dist/g2.min.js"></script>
+  <script>
+    window.antvG2Ready = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "{{ $.Site.Params.jsdelivrMirror }}/npm/@antv/g2@{{ $.Site.Params.g2Version }}/dist/g2.min.js";
+      script.async = true;
+      script.onload = resolve;
+      script.onerror = () => reject(new Error("AntV G2 加载失败"));
+      document.head.appendChild(script);
+    });
+  </script>
 {{- end }}
 
 {{- if not ($.Page.Store.Get "shortcode-antv-g2-id") }}
@@ -39,20 +48,24 @@
 </div>
 
 <script>
-(function (d) {
-  const chart = new G2.Chart({
-    container: "{{ $containerId }}",
-    autoFit: {{ $autoFit }},
-    padding: {{ $padding }},
-    margin: {{ $margin }},
+window.antvG2Ready
+  .then(async () => {
+    const chart = new G2.Chart({
+      container: "{{ $containerId }}",
+      autoFit: {{ $autoFit }},
+      padding: {{ $padding }},
+      margin: {{ $margin }},
+    });
+
+    {{ $script.Content | safeJS }}
+
+    chart.theme({ type: getTheme() === "dark" ? "dark" : "light" });
+
+    antvG2Charts.push(chart);
+
+    await chart.render();
+  })
+  .catch((error) => {
+    console.error("渲染 AntV G2 图表错误：", error);
   });
-
-  {{ $script.Content | safeJS }}
-
-  chart.theme({ type: getTheme() === "dark" ? "dark" : "light" });
-
-  antvG2Charts.push(chart);
-
-  chart.render();
-})(document);
 </script>

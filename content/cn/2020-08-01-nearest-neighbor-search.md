@@ -329,27 +329,27 @@ NSG [^fu2019fast] 提出了一种新的图结构 Monotonic Relative Neighborhood
 
 | 库                                                           | API                                                          |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [spotify/annoy](https://github.com/spotify/annoy)            | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> Go |
-| [vioshyvo/mrpt](https://github.com/vioshyvo/mrpt)            | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> [Go](https://github.com/rikonor/go-ann) |
+| [spotify/annoy](https://github.com/spotify/annoy)            | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> Go |
+| [vioshyvo/mrpt](https://github.com/vioshyvo/mrpt)            | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> [Go](https://github.com/rikonor/go-ann) |
 | [pixelogik/NearPy](https://github.com/pixelogik/NearPy)      | <i class="icon icon-python"></i> Python                      |
-| [aaalgo/kgraph](https://github.com/aaalgo/kgraph)            | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
-| [nmslib/nmslib](https://github.com/nmslib/nmslib)            | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
-| [nmslib/hnswlib](https://github.com/nmslib/hnswlib)          | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
+| [aaalgo/kgraph](https://github.com/aaalgo/kgraph)            | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
+| [nmslib/nmslib](https://github.com/nmslib/nmslib)            | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
+| [nmslib/hnswlib](https://github.com/nmslib/hnswlib)          | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
 | [lyst/rpforest](https://github.com/lyst/rpforest)            | <i class="icon icon-python"></i> Python                      |
-| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
+| [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
 | [ekzhu/datasketch](https://github.com/ekzhu/datasketch)      | <i class="icon icon-python"></i> Python                      |
 | [lmcinnes/pynndescent](https://github.com/lmcinnes/pynndescent) | <i class="icon icon-python"></i> Python                      |
-| [yahoojapan/NGT](https://github.com/yahoojapan/NGT)          | <i class="icon icon-c"></i> C, <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> [Python](https://github.com/yahoojapan/NGT/blob/master/python/README.md), <i class="icon icon-go"></i> [Go](https://github.com/yahoojapan/gongt), <i class="icon icon-ruby"></i> [Ruby](https://github.com/ankane/ngt) |
-| [microsoft/SPTAG](https://github.com/microsoft/SPTAG)        | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
-| [puffinn/puffinn](https://github.com/puffinn/puffinn)        | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
-| [kakao/n2](https://github.com/kakao/n2)                      | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> Go |
-| [ZJULearning/nsg](https://github.com/ZJULearning/nsg)        | <i class="icon icon-cpp"></i> C++                            |
+| [yahoojapan/NGT](https://github.com/yahoojapan/NGT)          | <i class="icon icon-c"></i> C, <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> [Python](https://github.com/yahoojapan/NGT/blob/master/python/README.md), <i class="icon icon-go"></i> [Go](https://github.com/yahoojapan/gongt), <i class="icon icon-ruby"></i> [Ruby](https://github.com/ankane/ngt) |
+| [microsoft/SPTAG](https://github.com/microsoft/SPTAG)        | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
+| [puffinn/puffinn](https://github.com/puffinn/puffinn)        | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
+| [kakao/n2](https://github.com/kakao/n2)                      | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> Go |
+| [ZJULearning/nsg](https://github.com/ZJULearning/nsg)        | <i class="icon icon-cplusplus"></i> C++                            |
 
 ### 开源搜索引擎
 
 | 搜索引擎                                                | API                                                          |
 | ------------------------------------------------------- | ------------------------------------------------------------ |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | <i class="icon icon-c"></i> C, <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-java"></i> Java<br/><i class="icon icon-go"></i> Go, <i class="icon icon-nodejs"></i> Node.js, <i class="icon icon-restful"></i> RESTful API |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | <i class="icon icon-c"></i> C, <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-java"></i> Java<br/><i class="icon icon-go"></i> Go, <i class="icon icon-nodejs"></i> Node.js, <i class="icon icon-restful"></i> RESTful API |
 | [vearch/vearch](https://github.com/vearch/vearch)       | <i class="icon icon-python"></i> Python, <i class="icon icon-go"></i> Go |
 
 ### 评测

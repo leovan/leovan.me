@@ -1,32 +1,25 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "路演女孩",
       "download": "路演女孩.jpg",
       "src": "/images/cn/2017-08-26-trip-to-melbourne/road-show-singer-1.jpg",
-      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/road-show-singer-1.jpg"
+      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/road-show-singer-1.jpg",
+      "lgSize": "1170-780",
+      "title": "路演女孩"
     },
     {
-      "alt": "路演大哥",
       "download": "路演大哥.jpg",
       "src": "/images/cn/2017-08-26-trip-to-melbourne/road-show-singer-2.jpg",
-      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/road-show-singer-2.jpg"
+      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/road-show-singer-2.jpg",
+      "lgSize": "1171-780",
+      "title": "路演大哥"
     }
   ]
 }

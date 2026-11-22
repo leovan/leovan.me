@@ -1,40 +1,32 @@
 {
-  "justifiedGalleryOptions": {
-    "rowHeight": 160,
-    "maxRowHeight": 320,
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
-    "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+  "options": {
+    "justifiedRowHeight": 240,
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
+    "justifiedMaxScale": 1.25,
+    "autoplayFirstVideo": false
   },
   "items": [
     {
-      "alt": "好个秋",
       "download": "好个秋.jpg",
       "src": "/images/photography/2016-11-05-autumn-01.jpg",
-      "thumb": "/images/photography/2016-11-05-autumn-01-thumbnail.jpg"
+      "thumb": "/images/photography/2016-11-05-autumn-01-thumbnail.jpg",
+      "lgSize": "4898-3265",
+      "title": "好个秋"
     },
     {
-      "alt": "好个秋",
       "download": "好个秋.jpg",
       "src": "/images/photography/2016-11-05-autumn-02.jpg",
-      "thumb": "/images/photography/2016-11-05-autumn-02-thumbnail.jpg"
+      "thumb": "/images/photography/2016-11-05-autumn-02-thumbnail.jpg",
+      "lgSize": "3000-2000",
+      "title": "好个秋"
     },
     {
-      "alt": "好个秋",
       "download": "好个秋.jpg",
       "src": "/images/photography/2016-11-05-autumn-03.jpg",
-      "thumb": "/images/photography/2016-11-05-autumn-03-thumbnail.jpg"
+      "thumb": "/images/photography/2016-11-05-autumn-03-thumbnail.jpg",
+      "lgSize": "3000-2000",
+      "title": "好个秋"
     }
   ]
 }

@@ -76,6 +76,12 @@ AI 是一种先进的生产力，这个应该不太会有人否认吧。我个�
 
 {{% flex-item %}}
 ```mermaid
+---
+config:
+  flowchart:
+    minNodeWidth: 0
+---
+
 flowchart TD
     A[你] --> B(🦞#1)
 ```
@@ -83,6 +89,12 @@ flowchart TD
 
 {{% flex-item %}}
 ```mermaid
+---
+config:
+  flowchart:
+    minNodeWidth: 0
+---
+
 flowchart TD
     A[你] --> B(🦞#1)
     A[你] --> C(🦞#2)
@@ -92,6 +104,12 @@ flowchart TD
 
 {{% flex-item %}}
 ```mermaid
+---
+config:
+  flowchart:
+    minNodeWidth: 0
+---
+
 flowchart TD
     A[你] --> B(🦞#01)
     B --> C(🦞#11)

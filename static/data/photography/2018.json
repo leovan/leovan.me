@@ -1,28 +1,18 @@
 {
-  "justifiedGalleryOptions": {
-    "rowHeight": 160,
-    "maxRowHeight": 320,
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
-    "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+  "options": {
+    "justifiedRowHeight": 240,
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
+    "justifiedMaxScale": 1.25,
+    "autoplayFirstVideo": false
   },
   "items": [
     {
-      "alt": "云之上",
       "download": "云之上.jpg",
       "src": "/images/photography/2018-09-11-over-the-cloud.jpg",
-      "thumb": "/images/photography/2018-09-11-over-the-cloud-thumbnail.jpg"
+      "thumb": "/images/photography/2018-09-11-over-the-cloud-thumbnail.jpg",
+      "lgSize": "2880-1620",
+      "title": "云之上"
     }
   ]
 }

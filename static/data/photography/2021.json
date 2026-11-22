@@ -1,34 +1,25 @@
 {
-  "justifiedGalleryOptions": {
-    "rowHeight": 160,
-    "maxRowHeight": 320,
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
-    "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+  "options": {
+    "justifiedRowHeight": 240,
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
+    "justifiedMaxScale": 1.25,
+    "autoplayFirstVideo": false
   },
   "items": [
     {
-      "alt": "书店过客",
       "download": "书店过客.jpg",
       "src": "/images/photography/2021-03-27-nanking-xianfeng-book-store.jpg",
-      "thumb": "/images/photography/2021-03-27-nanking-xianfeng-book-store-thumbnail.jpg"
+      "thumb": "/images/photography/2021-03-27-nanking-xianfeng-book-store-thumbnail.jpg",
+      "lgSize": "4032-3024",
+      "title": "书店过客"
     },
     {
-      "alt": "摄「富春山居图」",
       "download": "摄「富春山居图」.jpg",
       "src": "/images/photography/2021-04-09-hangzhou-yongan-mountain.jpg",
-      "thumb": "/images/photography/2021-04-09-hangzhou-yongan-mountain-thumbnail.jpg"
+      "thumb": "/images/photography/2021-04-09-hangzhou-yongan-mountain-thumbnail.jpg",
+      "lgSize": "1334-866",
+      "title": "摄「富春山居图」"
     }
   ]
 }

@@ -3,11 +3,6 @@
   <link
     rel="stylesheet"
     type="text/css"
-    href="{{ $.Site.Params.jsdelivrMirror }}/npm/justifiedGallery@{{ $.Site.Params.justifiedgalleryVersion }}/dist/css/justifiedGallery.min.css"
-  />
-  <link
-    rel="stylesheet"
-    type="text/css"
     href="{{ $.Site.Params.jsdelivrMirror }}/npm/lightgallery@{{ $.Site.Params.lightgalleryVersion }}/css/lightgallery-bundle.min.css"
   />
   <link
@@ -25,7 +20,6 @@
 
 {{- $galleryId := printf "gallery-%d" ($.Page.Store.Get "shortcode-gallery-id") }}
 {{- $data := .Get "data" }}
-
 
 <div
   class="shortcode-gallery"

@@ -1,38 +1,32 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "树",
       "download": "树.jpg",
       "src": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/tree.jpg",
-      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/tree.jpg"
+      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/tree.jpg",
+      "lgSize": "1727-1296",
+      "title": "树"
     },
     {
-      "alt": "路",
       "download": "路.jpg",
       "src": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/road.jpg",
-      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/road.jpg"
+      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/road.jpg",
+      "lgSize": "1349-1011",
+      "title": "路"
     },
     {
-      "alt": "河",
       "download": "河.jpg",
       "src": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/river.jpg",
-      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/river.jpg"
+      "thumb": "/images/cn/2021-10-06-travel-with-my-motorcycle-alone/river.jpg",
+      "lgSize": "1945-1296",
+      "title": "河"
     }
   ]
 }

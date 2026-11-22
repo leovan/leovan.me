@@ -1,38 +1,32 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "45 毫米手枪",
       "download": "45-毫米手枪.jpg",
       "src": "/images/cn/2018-09-15-tour-of-thailand/45mm-gun.jpg",
-      "thumb": "/images/cn/2018-09-15-tour-of-thailand/45mm-gun.jpg"
+      "thumb": "/images/cn/2018-09-15-tour-of-thailand/45mm-gun.jpg",
+      "lgSize": "1000-1000",
+      "title": "45 毫米手枪"
     },
     {
-      "alt": "还不赖的结果",
       "download": "还不赖的结果.jpg",
       "src": "/images/cn/2018-09-15-tour-of-thailand/target-sheet.jpg",
-      "thumb": "/images/cn/2018-09-15-tour-of-thailand/target-sheet.jpg"
+      "thumb": "/images/cn/2018-09-15-tour-of-thailand/target-sheet.jpg",
+      "lgSize": "1000-1000",
+      "title": "还不赖的结果"
     },
     {
-      "alt": "霰弹枪",
       "download": "霰弹枪.jpg",
       "src": "/images/cn/2018-09-15-tour-of-thailand/shotgun.jpg",
-      "thumb": "/images/cn/2018-09-15-tour-of-thailand/shotgun.jpg"
+      "thumb": "/images/cn/2018-09-15-tour-of-thailand/shotgun.jpg",
+      "lgSize": "999-999",
+      "title": "霰弹枪"
     }
   ]
 }

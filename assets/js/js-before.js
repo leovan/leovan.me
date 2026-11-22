@@ -62,26 +62,43 @@ function setMarkmapTheme(theme) {
   }
 }
 
+let mermaidThemeVersion = 0;
+let mermaidThemeQueue = Promise.resolve();
+
 function setMermaidTheme(theme) {
-  if (window.mermaid) {
-    document.querySelectorAll(".mermaid").forEach(element => {
-      element.removeAttribute("data-processed");
-      element.innerHTML = element.getAttribute("data-text");
-    });
+  if (!window.mermaid) return;
+
+  const version = ++mermaidThemeVersion;
+  mermaidThemeQueue = mermaidThemeQueue.then(async () => {
+    if (version !== mermaidThemeVersion) return;
 
     window.mermaid.initialize({
       startOnLoad: false,
-      theme: theme === "dark" ? "dark" : "neutral",
+      theme: theme === "dark" ? "redux-dark-color" : "redux-color",
       darkMode: theme === "dark" ? true : false,
       fontFamily: "var(--font-sans)",
     });
 
-    (async () => {
-      await window.mermaid.run({
-        querySelector: '.mermaid',
-      });
-    })();
-  }
+    for (const [index, element] of document.querySelectorAll(".mermaid").entries()) {
+      if (version !== mermaidThemeVersion) return;
+
+      try {
+        const { svg, bindFunctions } = await window.mermaid.render(
+          `mermaid-theme-${version}-${index}`,
+          element.getAttribute("data-text")
+        );
+
+        if (version !== mermaidThemeVersion) return;
+
+        element.innerHTML = svg;
+        bindFunctions?.(element);
+      } catch (error) {
+        console.error("设置 Mermaid 主题错误：", error);
+      }
+    }
+  }).catch(error => {
+    console.error("设置 Mermaid 主题错误：", error);
+  });
 }
 
 function setTheme(theme) {

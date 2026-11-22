@@ -1,38 +1,32 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "Hacking",
       "download": "Hacking.jpg",
       "src": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/hacking.jpg",
-      "thumb": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/hacking.jpg"
+      "thumb": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/hacking.jpg",
+      "lgSize": "1000-750",
+      "title": "Hacking"
     },
     {
-      "alt": "我",
       "download": "我.jpg",
       "src": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/me.jpg",
-      "thumb": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/me.jpg"
+      "thumb": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/me.jpg",
+      "lgSize": "1000-750",
+      "title": "我"
     },
     {
-      "alt": "午餐",
       "download": "午餐.jpg",
       "src": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/lunch.jpg",
-      "thumb": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/lunch.jpg"
+      "thumb": "/images/cn/2019-09-21-international-autonomous-greenhouse-challenge/lunch.jpg",
+      "lgSize": "1000-750",
+      "title": "午餐"
     }
   ]
 }

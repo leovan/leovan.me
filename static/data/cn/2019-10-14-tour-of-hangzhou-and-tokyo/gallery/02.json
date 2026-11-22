@@ -1,32 +1,25 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "浅草寺",
       "download": "浅草寺.jpg",
       "src": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/sensoji-temple-1.jpg",
-      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/sensoji-temple-1.jpg"
+      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/sensoji-temple-1.jpg",
+      "lgSize": "1000-667",
+      "title": "浅草寺"
     },
     {
-      "alt": "浅草寺",
       "download": "浅草寺.jpg",
       "src": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/sensoji-temple-2.jpg",
-      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/sensoji-temple-2.jpg"
+      "thumb": "/images/cn/2019-10-14-tour-of-hangzhou-and-tokyo/sensoji-temple-2.jpg",
+      "lgSize": "1000-667",
+      "title": "浅草寺"
     }
   ]
 }

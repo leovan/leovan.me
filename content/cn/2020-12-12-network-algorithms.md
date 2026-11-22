@@ -370,9 +370,9 @@ $$`
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [NetworkX](https://networkx.org/)                            | <i class="icon icon-python"></i> Python                      |
 | [graph-tool](https://graph-tool.skewed.de/)                  | <i class="icon icon-python"></i> Python                      |
-| [SNAP](https://snap.stanford.edu/index.html)                 | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
-| [NetworKit](https://github.com/networkit/networkit)          | <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python |
-| [igraph](https://igraph.org/)                                | <i class="icon icon-c"></i> C, <i class="icon icon-cpp"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-r"></i> R |
+| [SNAP](https://snap.stanford.edu/index.html)                 | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
+| [NetworKit](https://github.com/networkit/networkit)          | <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python |
+| [igraph](https://igraph.org/)                                | <i class="icon icon-c"></i> C, <i class="icon icon-cplusplus"></i> C++, <i class="icon icon-python"></i> Python, <i class="icon icon-r"></i> R |
 | [lightgraphs](https://github.com/JuliaGraphs/LightGraphs.jl) | <i class="icon icon-julia"></i> Julia                        |
 
 不同扩展包之间的性能比较如下表所示 [^lin2020benchmark]：

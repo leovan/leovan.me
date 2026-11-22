@@ -87,7 +87,7 @@ _2015.04 ~ 2015.10 算法设计和开发_
 ### 平台框架
 
 - <i class="icon icon-pytorch"></i> PyTorch: <i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-outline"></i><i class="icon-mask icon-star-outline"></i>
-- <i class="icon icon-spark"></i> Spark: <i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-outline"></i><i class="icon-mask icon-star-outline"></i>
+- <i class="icon icon-apachespark"></i> Spark: <i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-outline"></i><i class="icon-mask icon-star-outline"></i>
 - <i class="icon icon-qt"></i> Qt: <i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-outline"></i><i class="icon-mask icon-star-outline"></i>
 - <i class="icon icon-react"></i> React: <i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-filled"></i><i class="icon-mask icon-star-outline"></i><i class="icon-mask icon-star-outline"></i><i class="icon-mask icon-star-outline"></i>
 

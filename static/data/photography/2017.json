@@ -1,46 +1,39 @@
 {
-  "justifiedGalleryOptions": {
-    "rowHeight": 160,
-    "maxRowHeight": 320,
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
-    "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+  "options": {
+    "justifiedRowHeight": 240,
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
+    "justifiedMaxScale": 1.25,
+    "autoplayFirstVideo": false
   },
   "items": [
     {
-      "alt": "山",
       "download": "山.jpg",
       "src": "/images/photography/2017-07-14-mountains.jpg",
-      "thumb": "/images/photography/2017-07-14-mountains-thumbnail.jpg"
+      "thumb": "/images/photography/2017-07-14-mountains-thumbnail.jpg",
+      "lgSize": "3000-2000",
+      "title": "山"
     },
     {
-      "alt": "涧",
       "download": "涧.jpg",
       "src": "/images/photography/2017-07-14-stream.jpg",
-      "thumb": "/images/photography/2017-07-14-stream-thumbnail.jpg"
+      "thumb": "/images/photography/2017-07-14-stream-thumbnail.jpg",
+      "lgSize": "3000-2000",
+      "title": "涧"
     },
     {
-      "alt": "湾",
       "download": "湾.jpg",
       "src": "/images/photography/2017-08-25-bay.jpg",
-      "thumb": "/images/photography/2017-08-25-bay-thumbnail.jpg"
+      "thumb": "/images/photography/2017-08-25-bay-thumbnail.jpg",
+      "lgSize": "3000-2000",
+      "title": "湾"
     },
     {
-      "alt": "光",
       "download": "光.jpg",
       "src": "/images/photography/2017-08-11-light.jpg",
-      "thumb": "/images/photography/2017-08-11-light-thumbnail.jpg"
+      "thumb": "/images/photography/2017-08-11-light-thumbnail.jpg",
+      "lgSize": "4898-3265",
+      "title": "光"
     }
   ]
 }

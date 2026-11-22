@@ -1,38 +1,32 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "Welcome to IJCAI",
       "download": "Welcome-to-IJCAI.jpg",
       "src": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-opening.jpg",
-      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-opening.jpg"
+      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-opening.jpg",
+      "lgSize": "1040-780",
+      "title": "Welcome to IJCAI"
     },
     {
-      "alt": "我司的展台",
       "download": "我司的展台.jpg",
       "src": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-jd-me.jpg",
-      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-jd-me.jpg"
+      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-jd-me.jpg",
+      "lgSize": "585-780",
+      "title": "我司的展台"
     },
     {
-      "alt": "Bye, IJCAI",
       "download": "Bye-IJCAI.jpg",
       "src": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-closing.jpg",
-      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-closing.jpg"
+      "thumb": "/images/cn/2017-08-26-trip-to-melbourne/ijcai-closing.jpg",
+      "lgSize": "1040-780",
+      "title": "Bye, IJCAI"
     }
   ]
 }

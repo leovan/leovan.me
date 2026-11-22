@@ -1,90 +1,187 @@
 {{- if $.Page.Store.Get "shortcode-gallery" }}
-  <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/jquery@{{ $.Site.Params.jQueryVersion }}/dist/jquery.min.js"></script>
-  <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/justifiedGallery@{{ $.Site.Params.justifiedgalleryVersion }}/dist/js/jquery.justifiedGallery.min.js"></script>
   <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/lightgallery@{{ $.Site.Params.lightgalleryVersion }}/lightgallery.min.js"></script>
   <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/lightgallery@{{ $.Site.Params.lightgalleryVersion }}/plugins/thumbnail/lg-thumbnail.min.js"></script>
+  <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/lightgallery@{{ $.Site.Params.lightgalleryVersion }}/plugins/video/lg-video.min.js"></script>
   <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/lightgallery@{{ $.Site.Params.lightgalleryVersion }}/plugins/zoom/lg-zoom.min.js"></script>
 
   <script>
-    function setGalleryItemElementAttribute(el, name, value) {
-      if (value !== undefined && value !== null) {
-        el.setAttribute(name, value);
+    (() => {
+      function createGalleryThumbnail(item, index, gallery) {
+        const trigger = document.createElement("a");
+        const image = document.createElement("img");
+
+        trigger.href = item.src;
+        if (item.lgSize) {
+          trigger.setAttribute("data-lg-size", item.lgSize);
+        }
+        if (item.title || item.alt) {
+          trigger.title = item.title || item.alt;
+        }
+        image.alt = item.title || item.alt || "";
+        image.src = item.thumb;
+        image.loading = "lazy";
+        image.decoding = "async";
+        trigger.appendChild(image);
+        trigger.addEventListener("click", (event) => {
+          event.preventDefault();
+          gallery.openGallery(index, trigger);
+        });
+
+        return trigger;
       }
-    }
 
-    function createGalleryItemElement(item) {
-      let outerElement = document.createElement("a");
-      let innerElement = document.createElement("img");
+      function getGalleryItemRatio(item) {
+        const [width, height] = (item.lgSize || "").split("-").map(Number);
+        return width > 0 && height > 0 ? width / height : 16 / 9;
+      }
 
-      setGalleryItemElementAttribute(innerElement, "alt", item["alt"]);
-      setGalleryItemElementAttribute(
-        outerElement,
-        "data-download",
-        item["download"],
-      );
-      setGalleryItemElementAttribute(
-        outerElement,
-        "data-iframe",
-        item["iframe"],
-      );
-      setGalleryItemElementAttribute(
-        outerElement,
-        "data-iframe-title",
-        item["iframeTitle"],
-      );
-      setGalleryItemElementAttribute(
-        outerElement,
-        "data-poster",
-        item["poster"],
-      );
-      setGalleryItemElementAttribute(outerElement, "data-sizes", item["sizes"]);
-      setGalleryItemElementAttribute(outerElement, "href", item["src"]);
-      setGalleryItemElementAttribute(
-        outerElement,
-        "data-sub-html",
-        item["subHtml"],
-      );
-      setGalleryItemElementAttribute(innerElement, "src", item["thumb"]);
-      setGalleryItemElementAttribute(outerElement, "title", item["title"]);
-      setGalleryItemElementAttribute(outerElement, "data-video", item["video"]);
+      function layoutGallery(galleryElement, data) {
+        const triggers = Array.from(galleryElement.children);
+        const ratios = data.items.map(getGalleryItemRatio);
+        const targetHeight = data.options.justifiedRowHeight || 180;
+        const maxHeight = targetHeight * (data.options.justifiedMaxScale || 1.75);
+        const gap = data.options.justifiedGap ?? 8;
+        const lastRow = data.options.justifiedLastRow || "start";
+        let layoutWidth = 0;
 
-      outerElement.appendChild(innerElement);
+        function layout() {
+          const containerWidth = galleryElement.clientWidth;
+          if (!containerWidth) {
+            return;
+          }
+          layoutWidth = containerWidth;
 
-      return outerElement;
-    }
+          let top = 0;
+          let row = [];
+          let ratioSum = 0;
 
-    function createGallery(elId, data) {
-      // https://miromannino.github.io/Justified-Gallery/options-and-events/
-      let justifiedGalleryOptions = data["justifiedGalleryOptions"];
+          function layoutRow(height, fillWidth = false) {
+            const rowHeight = Math.min(height, maxHeight);
+            const availableWidth = containerWidth - gap * (row.length - 1);
+            const widthScale = fillWidth
+              ? availableWidth / (rowHeight * ratioSum)
+              : 1;
+            let left = 0;
 
-      // https://www.lightgalleryjs.com/docs/settings/
-      let lightGalleryOptions = data["lightGalleryOptions"];
-      lightGalleryOptions["plugins"] = [lgZoom, lgThumbnail];
-      lightGalleryOptions["licenseKey"] = "0000-0000-000-0001";
+            row.forEach(({ trigger, ratio }) => {
+              const width = rowHeight * ratio * widthScale;
+              trigger.classList.toggle("shortcode-gallery-fill", fillWidth);
+              trigger.style.display = "block";
+              trigger.style.left = `${left}px`;
+              trigger.style.top = `${top}px`;
+              trigger.style.width = `${width}px`;
+              trigger.style.height = `${rowHeight}px`;
+              left += width + gap;
+            });
+            top += rowHeight + gap;
+          }
 
-      let galleryElement = document.getElementById(elId);
-      galleryElement.innerHTML = "";
-      data["items"].forEach(function (item) {
-        let galleryItemElement = createGalleryItemElement(item);
-        galleryElement.appendChild(galleryItemElement);
-      });
+          triggers.forEach((trigger, index) => {
+            const ratio = ratios[index];
+            row.push({ trigger, ratio });
+            ratioSum += ratio;
 
-      $("#" + elId)
-        .justifiedGallery(justifiedGalleryOptions)
-        .on("jg.complete", function () {
-          lightGallery(document.getElementById(elId), lightGalleryOptions);
+            const availableWidth = containerWidth - gap * (row.length - 1);
+            const rowHeight = availableWidth / ratioSum;
+            if (rowHeight <= targetHeight) {
+              layoutRow(rowHeight);
+              row = [];
+              ratioSum = 0;
+            }
+          });
+
+          if (row.length) {
+            if (lastRow === "hide") {
+              row.forEach(({ trigger }) => {
+                trigger.style.display = "none";
+              });
+            } else {
+              const availableWidth = containerWidth - gap * (row.length - 1);
+              layoutRow(
+                lastRow === "justify" ? availableWidth / ratioSum : targetHeight,
+                lastRow === "justify",
+              );
+            }
+          }
+
+          galleryElement.style.height = `${Math.max(top - gap, 0)}px`;
+        }
+
+        triggers.forEach((trigger, index) => {
+          if (data.items[index].lgSize) {
+            return;
+          }
+
+          const image = trigger.querySelector("img");
+          const updateRatio = () => {
+            if (image.naturalWidth > 0 && image.naturalHeight > 0) {
+              ratios[index] = image.naturalWidth / image.naturalHeight;
+              layout();
+            }
+          };
+          if (image.complete) {
+            updateRatio();
+          } else {
+            image.addEventListener("load", updateRatio, { once: true });
+          }
         });
-    }
 
-    $(document).ready(function () {
-      $(".shortcode-gallery").each(function () {
-        let dataURL = $(this).attr("data");
-        let elId = this.id;
-
-        $.getJSON(dataURL, function (data) {
-          createGallery(elId, data);
+        const resizeObserver = new ResizeObserver(() => {
+          if (galleryElement.clientWidth !== layoutWidth) {
+            layout();
+          }
         });
-      });
-    });
+        resizeObserver.observe(galleryElement);
+        layout();
+      }
+
+      function createGallery(galleryElement, data) {
+        const gallery = lightGallery(galleryElement, {
+          licenseKey: "0000-0000-000-0000",
+          ...data.options,
+          iframeHeight: "100%",
+          iframeMaxHeight: "100%",
+          iframeWidth: "100%",
+          iframeMaxWidth: "100%",
+          dynamic: true,
+          dynamicEl: data.items.map((item) => ({
+            ...item,
+            subHtml: item.subHtml || item.title,
+          })),
+          plugins: [lgZoom, lgThumbnail, lgVideo],
+        });
+        const fragment = document.createDocumentFragment();
+
+        data.items.forEach((item, index) => {
+          fragment.appendChild(createGalleryThumbnail(item, index, gallery));
+        });
+        galleryElement.replaceChildren(fragment);
+        layoutGallery(galleryElement, data);
+      }
+
+      document.querySelectorAll(".shortcode-gallery").forEach(
+        async (galleryElement) => {
+          const dataURL = galleryElement.getAttribute("data");
+          if (!dataURL) {
+            return;
+          }
+
+          try {
+            const response = await fetch(dataURL);
+            if (!response.ok) {
+              throw new Error(
+                `Failed to load gallery data: ${response.status} ${response.statusText}`,
+              );
+            }
+            createGallery(galleryElement, await response.json());
+          } catch (error) {
+            console.error(
+              `Unable to initialize gallery #${galleryElement.id}`,
+              error,
+            );
+          }
+        },
+      );
+    })();
   </script>
 {{- end }}

@@ -1,29 +1,38 @@
+{{- if or ($.Page.Store.Get "shortcode-copy-to-clipboard") (.IsPage) }}
 <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/clipboard@{{ $.Site.Params.clipboardjsVersion }}/dist/clipboard.min.js"></script>
 <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/@popperjs/core@{{ $.Site.Params.popperVersion }}/dist/umd/popper.min.js"></script>
 <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/tippy.js@{{ $.Site.Params.tippyVersion }}/dist/tippy-bundle.umd.min.js"></script>
+{{- end }}
 
 {{- if .Store.Get "hasMermaid" }}
   <script type="module">
-    import mermaid from "{{ $.Site.Params.jsdelivrMirror }}/npm/mermaid@{{ $.Site.Params.mermaidVersion }}/dist/mermaid.esm.min.mjs";
+    try {
+      const { default: mermaid } = await import("{{ $.Site.Params.jsdelivrMirror }}/npm/mermaid@{{ $.Site.Params.mermaidVersion }}/dist/mermaid.esm.min.mjs");
 
-    document.querySelectorAll(".mermaid").forEach(element => {
-      element.setAttribute("data-text", element.innerHTML);
-    });
+      document.querySelectorAll(".mermaid").forEach(element => {
+        element.setAttribute("data-text", element.textContent.trim());
+      });
 
-    mermaid.initialize({
-      startOnLoad: false,
-      theme: getTheme() === "dark" ? "dark" : "neutral",
-      darkMode: getTheme() === "dark" ? true : false,
-      fontFamily: "var(--font-sans)",
-    });
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: getTheme() === "dark" ? "redux-dark-color" : "redux-color",
+        darkMode: getTheme() === "dark" ? true : false,
+        fontFamily: "var(--font-sans)",
+      });
 
-    await mermaid.run({
-      querySelector: '.mermaid',
-    });
+      await mermaid.run({
+        querySelector: '.mermaid',
+      });
 
-    window.mermaid = mermaid;
+      window.mermaid = mermaid;
+    } catch (error) {
+      console.error("Mermaid 加载或渲染失败：", error);
+    } finally {
+      document.querySelectorAll(".mermaid").forEach(element => {
+        element.style.removeProperty("visibility");
+      });
+    }
   </script>
-  <script src="/js/mermaid.js"></script>
 {{- end }}
 
 {{- if .Store.Get "hasMarkmap" }}
@@ -34,7 +43,7 @@
       }
     };
   </script>
-  <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/markmap-autoloader@{{ $.Site.Params.markmapVersion }}"></script>
+  <script src="{{ $.Site.Params.jsdelivrMirror }}/npm/@markmap/autoloader@{{ $.Site.Params.markmapVersion }}"></script>
 {{- end }}
 
 <script src="/js/theme.js"></script>

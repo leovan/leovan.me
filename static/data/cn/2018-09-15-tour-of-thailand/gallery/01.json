@@ -1,26 +1,18 @@
 {
-  "justifiedGalleryOptions": {
-    "captions": true,
-    "captionSettings": {
-      "animationDuration": 400,
-      "visibleOpacity": 0.8,
-      "nonVisibleOpacity": 0.0
-    },
-    "cssAnimation": false,
-    "lastRow": "justify",
-    "margins": 6
-  },
-  "lightGalleryOptions": {
+  "options": {
+    "justifiedGap": 6,
+    "justifiedLastRow": "justify",
     "autoplayFirstVideo": false,
-    "iframeMaxHeight": "90%",
-    "iframeMaxWidth": "90%"
+    "justifiedRowHeight": 240,
+    "justifiedMaxScale": 1.25
   },
   "items": [
     {
-      "alt": "蓝蓝的天空",
       "download": "蓝蓝的天空.jpg",
       "src": "/images/cn/2018-09-15-tour-of-thailand/blue-sky.jpg",
-      "thumb": "/images/cn/2018-09-15-tour-of-thailand/blue-sky.jpg"
+      "thumb": "/images/cn/2018-09-15-tour-of-thailand/blue-sky.jpg",
+      "lgSize": "1440-810",
+      "title": "蓝蓝的天空"
     }
   ]
 }

@@ -3,5 +3,9 @@
 
   @media (width < 40rem) {
     display: block;
+
+    .shortcode-flex-item {
+      text-align: center;
+    }
   }
 }

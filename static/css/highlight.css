@@ -127,18 +127,13 @@ code[class="language-plain"]:before {
 
 .chroma {
   margin: 0;
+  -webkit-text-size-adjust: none;
 }
-
-/* Other */
-.chroma .x {}
 
 /* Error */
 .chroma .err {
   color: #ef6155;
 }
-
-/* CodeLine */
-.chroma .cl {}
 
 /* LineLink */
 .chroma .lnlinks {
@@ -228,19 +223,10 @@ code[class="language-plain"]:before {
   color: #fec418;
 }
 
-/* Name */
-.chroma .n {}
-
 /* NameAttribute */
 .chroma .na {
   color: #06b6ef;
 }
-
-/* NameBuiltin */
-.chroma .nb {}
-
-/* NameBuiltinPseudo */
-.chroma .bp {}
 
 /* NameClass */
 .chroma .nc {
@@ -257,24 +243,10 @@ code[class="language-plain"]:before {
   color: #5bc4bf;
 }
 
-/* NameEntity */
-.chroma .ni {}
-
 /* NameException */
 .chroma .ne {
   color: #ef6155;
 }
-
-/* NameFunction */
-.chroma .nf {
-  color: #06b6ef;
-}
-
-/* NameFunctionMagic */
-.chroma .fm {}
-
-/* NameLabel */
-.chroma .nl {}
 
 /* NameNamespace */
 .chroma .nn {
@@ -285,9 +257,6 @@ code[class="language-plain"]:before {
 .chroma .nx {
   color: #06b6ef;
 }
-
-/* NameProperty */
-.chroma .py {}
 
 /* NameTag */
 .chroma .nt {
@@ -300,16 +269,34 @@ code[class="language-plain"]:before {
 }
 
 /* NameVariableClass */
-.chroma .vc {}
+.chroma .vc {
+  color: #ef6155;
+}
 
 /* NameVariableGlobal */
-.chroma .vg {}
+.chroma .vg {
+  color: #ef6155;
+}
 
 /* NameVariableInstance */
-.chroma .vi {}
+.chroma .vi {
+  color: #ef6155;
+}
 
 /* NameVariableMagic */
-.chroma .vm {}
+.chroma .vm {
+  color: #ef6155;
+}
+
+/* NameFunction */
+.chroma .nf {
+  color: #06b6ef;
+}
+
+/* NameFunctionMagic */
+.chroma .fm {
+  color: #06b6ef;
+}
 
 /* Literal */
 .chroma .l {
@@ -434,6 +421,11 @@ code[class="language-plain"]:before {
   color: #5bc4bf;
 }
 
+/* OperatorReserved */
+.chroma .or {
+  color: #5bc4bf;
+}
+
 /* Punctuation */
 .chroma .p {}
 
@@ -472,9 +464,6 @@ code[class="language-plain"]:before {
   color: #8d8687;
 }
 
-/* Generic */
-.chroma .g {}
-
 /* GenericDeleted */
 .chroma .gd {
   color: #ef6155;
@@ -485,9 +474,6 @@ code[class="language-plain"]:before {
   font-style: italic;
 }
 
-/* GenericError */
-.chroma .gr {}
-
 /* GenericHeading */
 .chroma .gh {
   font-weight: bold;
@@ -497,9 +483,6 @@ code[class="language-plain"]:before {
 .chroma .gi {
   color: #48b685;
 }
-
-/* GenericOutput */
-.chroma .go {}
 
 /* GenericPrompt */
 .chroma .gp {
@@ -517,12 +500,3 @@ code[class="language-plain"]:before {
   color: #5bc4bf;
   font-weight: bold;
 }
-
-/* GenericTraceback */
-.chroma .gt {}
-
-/* GenericUnderline */
-.chroma .gl {}
-
-/* TextWhitespace */
-.chroma .w {}

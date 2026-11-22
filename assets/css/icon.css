@@ -23,50 +23,9 @@
   --icon-lucide-square-terminal: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-terminal-icon lucide-square-terminal"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg>');
   --icon-lucide-video: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video-icon lucide-video"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>');
 
-  --icon-adobe: url("/images/icons/adobe.svg");
-  --icon-airbnb: url("/images/icons/airbnb.svg");
-  --icon-alibaba: url("/images/icons/alibaba.svg");
-  --icon-alipay: url("/images/icons/alipay.svg");
-  --icon-apple: url("/images/icons/apple.svg");
-  --icon-bilibili: url("/images/icons/bilibili.svg");
-  --icon-c: url("/images/icons/c.svg");
-  --icon-caffe2: url("/images/icons/caffe2.svg");
-  --icon-cpp: url("/images/icons/cpp.svg");
-  --icon-facebook: url("/images/icons/facebook.svg");
-  --icon-firefox: url("/images/icons/firefox.svg");
-  --icon-go: url("/images/icons/go.svg");
-  --icon-google: url("/images/icons/google.svg");
-  --icon-huggingface: url("/images/icons/huggingface.svg");
-  --icon-ibm: url("/images/icons/ibm.svg");
-  --icon-java: url("/images/icons/java.svg");
-  --icon-javascript: url("/images/icons/javascript.svg");
-  --icon-julia: url("/images/icons/julia.svg");
-  --icon-keras: url("/images/icons/keras.svg");
-  --icon-linux: url("/images/icons/linux.svg");
-  --icon-macos: url("/images/icons/macos.svg");
-  --icon-microsoft: url("/images/icons/microsoft.svg");
-  --icon-modelscope: url("/images/icons/modelscope.svg");
   --icon-mxnet: url("/images/icons/mxnet.png");
-  --icon-nodejs: url("/images/icons/nodejs.svg");
-  --icon-paddlepaddle: url("/images/icons/paddlepaddle.png");
-  --icon-python: url("/images/icons/python.svg");
-  --icon-pytorch: url("/images/icons/pytorch.svg");
-  --icon-qq: url("/images/icons/qq.svg");
-  --icon-qt: url("/images/icons/qt.svg");
-  --icon-r: url("/images/icons/r.svg");
-  --icon-react: url("/images/icons/react.svg");
   --icon-restful: url("/images/icons/restful.png");
-  --icon-ruby: url("/images/icons/ruby.svg");
-  --icon-rust: url("/images/icons/rust.svg");
-  --icon-salesforce: url("/images/icons/salesforce.svg");
-  --icon-spark: url("/images/icons/spark.svg");
   --icon-sonnet: url("/images/icons/sonnet.png");
-  --icon-swift: url("/images/icons/swift.svg");
-  --icon-tensorflow: url("/images/icons/tensorflow.svg");
-  --icon-typescript: url("/images/icons/typescript.svg");
-  --icon-wechat: url("/images/icons/wechat.svg");
-  --icon-windows: url("/images/icons/windows.svg");
-  --icon-youtube: url("/images/icons/youtube.svg");
 }
 
 @layer theme {
@@ -75,17 +34,9 @@
   }
 }
 
-.icon {
-  display: inline-block;
-  font-style: normal;
-  font-variant: normal;
-  text-rendering: auto;
-}
-
 .icon,
 .icon-mask {
   display: inline-block;
-  background-size: auto 1em;
   background-repeat: no-repeat;
   background-position: center center;
   font-size: 1em;
@@ -97,7 +48,16 @@
   mask-size: 1em 1em;
 }
 
+.icon {
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  background-size: contain;
+}
+
 .icon-mask {
+  background-size: auto 1em;
   background-color: var(--color-html-foreground);
 }
 
@@ -185,95 +145,103 @@
 
 /* custom */
 .icon-adobe {
-  background-image: var(--icon-adobe);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/adobe/default.svg');
 }
 
 .icon-airbnb {
-  background-image: var(--icon-airbnb);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/airbnb/default.svg');
 }
 
 .icon-alibaba {
-  background-image: var(--icon-alibaba);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/alibaba/default.svg');
 }
 
 .icon-alipay {
-  background-image: var(--icon-alipay);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/alipay/default.svg');
+}
+
+.icon-amd {
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/amd/default.svg');
+}
+
+.icon-apachespark {
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg');
 }
 
 .icon-apple {
-  background-image: var(--icon-apple);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/apple/mono.svg');
 }
 
 .icon-bilibili {
-  background-image: var(--icon-bilibili);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/bilibili/default.svg');
 }
 
 .icon-c {
-  background-image: var(--icon-c);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/c/c-original.svg');
 }
 
 .icon-caffe2 {
-  background-image: var(--icon-caffe2);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/caffe2/default.svg');
 }
 
-.icon-cpp {
-  background-image: var(--icon-cpp);
+.icon-cplusplus {
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg');
 }
 
 .icon-facebook {
-  background-image: var(--icon-facebook);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/facebook/default.svg');
 }
 
 .icon-firefox {
-  background-image: var(--icon-firefox);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/firefox/default.svg');
 }
 
 .icon-go {
-  background-image: var(--icon-go);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/go/go-original.svg');
 }
 
 .icon-google {
-  background-image: var(--icon-google);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/google/default.svg');
 }
 
 .icon-huggingface {
-  background-image: var(--icon-huggingface);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/huggingface/default.svg');
 }
 
 .icon-ibm {
-  background-image: var(--icon-ibm);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/ibm/default.svg');
 }
 
 .icon-java {
-  background-image: var(--icon-java);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/java/java-original.svg');
 }
 
 .icon-javascript {
-  background-image: var(--icon-javascript);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg');
 }
 
 .icon-julia {
-  background-image: var(--icon-julia);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/julia/julia-original.svg');
 }
 
 .icon-keras {
-  background-image: var(--icon-keras);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/keras/keras-original.svg');
 }
 
 .icon-linux {
-  background-image: var(--icon-linux);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/linux/default.svg');
 }
 
 .icon-macos {
-  background-image: var(--icon-macos);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/apple/mono.svg');
 }
 
 .icon-microsoft {
-  background-image: var(--icon-microsoft);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/microsoft/default.svg');
 }
 
 .icon-modelscope {
-  background-image: var(--icon-modelscope);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/modelscope/default.svg');
 }
 
 .icon-mxnet {
@@ -281,35 +249,35 @@
 }
 
 .icon-nodejs {
-  background-image: var(--icon-nodejs);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg');
 }
 
 .icon-paddlepaddle {
-  background-image: var(--icon-paddlepaddle);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/paddlepaddle/default.svg');
 }
 
 .icon-python {
-  background-image: var(--icon-python);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/python/python-original.svg');
 }
 
 .icon-pytorch {
-  background-image: var(--icon-pytorch);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg');
 }
 
 .icon-qq {
-  background-image: var(--icon-qq);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/qq/default.svg');
 }
 
 .icon-qt {
-  background-image: var(--icon-qt);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/qt/qt-original.svg');
 }
 
 .icon-r {
-  background-image: var(--icon-r);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/r/r-original.svg');
 }
 
 .icon-react {
-  background-image: var(--icon-react);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/react/react-original.svg');
 }
 
 .icon-restful {
@@ -317,19 +285,15 @@
 }
 
 .icon-ruby {
-  background-image: var(--icon-ruby);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg');
 }
 
 .icon-rust {
-  background-image: var(--icon-rust);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/rust/rust-original.svg');
 }
 
 .icon-salesforce {
-  background-image: var(--icon-salesforce);
-}
-
-.icon-spark {
-  background-image: var(--icon-spark);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/salesforce/default.svg');
 }
 
 .icon-sonnet {
@@ -337,25 +301,29 @@
 }
 
 .icon-swift {
-  background-image: var(--icon-swift);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/swift/swift-original.svg');
 }
 
 .icon-tensorflow {
-  background-image: var(--icon-tensorflow);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg');
 }
 
 .icon-typescript {
-  background-image: var(--icon-typescript);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg');
+}
+
+.icon-vulkan {
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/vulkan/default.svg');
 }
 
 .icon-wechat {
-  background-image: var(--icon-wechat);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/wechat/default.svg');
 }
 
 .icon-windows {
-  background-image: var(--icon-windows);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/windows/default.svg');
 }
 
 .icon-youtube {
-  background-image: var(--icon-youtube);
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/youtube/default.svg');
 }
