@@ -35,7 +35,7 @@
 .shortcode-admonition {
   border-radius: 0.25rem;
   border-width: 0;
-  border-left-width: var(--spacing-shortcode-admonition-border);
+  /* border-left-width: var(--spacing-shortcode-admonition-border); */
   display: flow-root;
   padding: 0 var(--spacing-shortcode-admonition-padding-x);
   page-break-inside: avoid;
@@ -73,8 +73,9 @@
       var(--spacing-shortcode-admonition-title-icon-size)
   );
   padding-right: var(--spacing-shortcode-admonition-padding-x);
-  border-left-width: var(--spacing-shortcode-admonition-border);
-  border-top-left-radius: 0.1em;
+  /* border-left-width: var(--spacing-shortcode-admonition-border); */
+  border-top-left-radius: 0.25em;
+  border-top-right-radius: 0.25em;
 }
 
 .shortcode-admonition .shortcode-admonition-title {
