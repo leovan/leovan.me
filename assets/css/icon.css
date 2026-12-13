@@ -300,6 +300,10 @@
   background-image: var(--icon-sonnet);
 }
 
+.icon-sql {
+  background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/glincker/thesvg@main/public/icons/azure-sql-database/default.svg');
+}
+
 .icon-swift {
   background-image: url('{{ $.Site.Params.jsdelivrMirror }}/gh/devicons/devicon@latest/icons/swift/swift-original.svg');
 }

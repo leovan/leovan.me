@@ -235,7 +235,7 @@
   }
 
   thead,
-  tr:nth-child(even) {
+  tbody tr:nth-child(even) {
     background: var(--color-block-background);
 
     code:not([class]),
