@@ -13,6 +13,12 @@ tags:
   - Root Cause Analysis
   - RCA
   - 根本原因分析
+  - Delta 法
+  - LMDI 法
+  - 链式拆解法
+  - 组间组内拆解法
+  - KOB 分解
+  - Kitagawa–Oaxaca–Blinder Decomposition
 ---
 
 本篇将围绕加法、乘法、漏斗、比率四类典型指标结构介绍基础分析方法。
