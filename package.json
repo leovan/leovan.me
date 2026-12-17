@@ -8,7 +8,7 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "hugo-extended": "^0.172.1",
+    "hugo-extended": "^0.172.2",
     "tailwindcss": "^4.3.5"
   }
 }

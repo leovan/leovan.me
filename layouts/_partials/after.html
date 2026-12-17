@@ -14,10 +14,10 @@
       });
 
       mermaid.initialize({
-        startOnLoad: false,
-        theme: getTheme() === "dark" ? "redux-dark-color" : "redux-color",
-        darkMode: getTheme() === "dark" ? true : false,
         fontFamily: "var(--font-sans)",
+        markdownAlwaysOn: true,
+        startOnLoad: false,
+        theme: theme === "dark" ? "dark" : "default",
       });
 
       await mermaid.run({

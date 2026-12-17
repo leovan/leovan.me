@@ -7,10 +7,6 @@ function getTheme() {
 
   if ("theme" in localStorage) {
     theme = localStorage.getItem("theme");
-  } else {
-    if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      theme = "dark";
-    }
   }
 
   if (theme === "dark") {
@@ -73,10 +69,10 @@ function setMermaidTheme(theme) {
     if (version !== mermaidThemeVersion) return;
 
     window.mermaid.initialize({
-      startOnLoad: false,
-      theme: theme === "dark" ? "redux-dark-color" : "redux-color",
-      darkMode: theme === "dark" ? true : false,
       fontFamily: "var(--font-sans)",
+      markdownAlwaysOn: true,
+      startOnLoad: false,
+      theme: theme === "dark" ? "dark" : "default",
     });
 
     for (const [index, element] of document.querySelectorAll(".mermaid").entries()) {
