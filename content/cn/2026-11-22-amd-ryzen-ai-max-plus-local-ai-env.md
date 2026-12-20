@@ -125,9 +125,9 @@ sudo udevadm trigger
 
 重启电脑后，运行如下命令安装 `amdgpu-install`：
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 请通过 [ROCm 官网](https://rocm.docs.amd.com/en/latest/install/rocm.html)获取最新安装包。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ```sh
 sudo apt update
@@ -201,9 +201,9 @@ asan            (for users of ASAN enabled ROCm packages)
 ```
 {{% /details %}}
 
-{{% admonition type="tips" title="提示" %}}
+{{< admonition type="tips" title="提示" >}}
 建议安装相关依赖：`sudo apt install libatomic1 libquadmath0`。
-{{% /admonition %}}
+{{< /admonition >}}
 
 运行如下命令安装相关组件：
 
@@ -211,9 +211,9 @@ asan            (for users of ASAN enabled ROCm packages)
 sudo amdgpu-install --usecase=dkms,graphics,rocm,opencl,hip,hiplibsdk --gfxversion=gfx1151
 ```
 
-{{% admonition type="tips" title="提示" %}}
+{{< admonition type="tips" title="提示" >}}
 为方便后续编译其他软件源码，可选安装相关依赖：`sudo apt install amdrocm-blas-dev amdrocm-ccl-dev`。
-{{% /admonition %}}
+{{< /admonition >}}
 
 安装完毕后通过 `amd-smi` 命令可以验证安装结果：
 
@@ -720,6 +720,6 @@ flm serve \
 
 此时可以同时启动一个 Embedding 模型、一个 ASR 模型、一个 Decision 模型和一个多模态模型（OCR 模型），模型文件存储在 `~/.config/flm/models` 中，设置 `FLM_MODEL_PATH` 环境变量可以修改模型存储路径。
 
-{{% admonition type="danger" title="危险" %}}
+{{< admonition type="danger" title="危险" >}}
 以上为了方便内网调用，均通过 `0.0.0.0` 部署服务，且均未设置 API Key，请避免将相关端口暴露在公网环境。
-{{% /admonition %}}
+{{< /admonition >}}

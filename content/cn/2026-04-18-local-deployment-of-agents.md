@@ -33,9 +33,9 @@ tags:
 
 为了更好的进行环境隔离，后续我们使用 Podman 安装不同的智能体框架。
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 在 Windows 系统下，单击开始按钮，搜索 `启用或关闭 Windows 功能`，在打开的窗口中将 `Hyper-V` 和 `适用于 Linux 的 Windows 子系统` 及其子项全部勾选，单击确定，待系统启用功能后重启电脑。
-{{% /admonition %}}
+{{< /admonition >}}
 
 运行如下命令安装 Podman：
 
@@ -217,15 +217,15 @@ podman restart openclaw-openclaw-gateway-1
 
 {{< figure src="/images/cn/2026-04-18-local-deployment-of-openclaw-qwenpaw-and-hermes-agent/openclaw-web.avif" >}}
 
-{{% admonition type="danger" title="警告" %}}
+{{< admonition type="danger" title="警告" >}}
 OpenClaw 管理页面虽然支持权限校验，但为了安全起见，请勿将其暴露在公网。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ## 消息频道
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 在 Windows 系统下，`podman compose` 命令需要在 OpenClaw 源代码目录下运行。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ### 飞书
 
@@ -381,13 +381,13 @@ podman run -d `
 
 {{< figure src="/images/cn/2026-04-18-local-deployment-of-openclaw-qwenpaw-and-hermes-agent/qwenpaw-web.avif" >}}
 
-{{% admonition type="danger" title="警告" %}}
+{{< admonition type="danger" title="警告" >}}
 QwenPaw 管理页面暂无权限校验，请勿将其暴露在公网。
-{{% /admonition %}}
+{{< /admonition >}}
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 在 QwenPaw 中需要进入 `智能体管理` 中新建一个智能体，`默认智能体` 无法进行修改。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ## 消息频道
 
@@ -499,9 +499,9 @@ podman run -d `
 
 {{< figure src="/images/cn/2026-04-18-local-deployment-of-openclaw-qwenpaw-and-hermes-agent/hermes-agent-web.avif" >}}
 
-{{% admonition type="danger" title="警告" %}}
+{{< admonition type="danger" title="警告" >}}
 Hermes Agent 管理页面暂无权限校验，请勿将其暴露在公网。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ## 消息频道
 

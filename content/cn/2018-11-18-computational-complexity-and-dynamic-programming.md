@@ -67,9 +67,9 @@ $$`
 
 根据上面的三个渐进记号，不难证明如下定理：
 
-{{% admonition title="**定理 1**" no-icon=true %}}
+{{< admonition title="**定理 1**" no-icon=true >}}
 对于任意两个函数 `$f \left(n\right)$` 和 `$g \left(n\right)$`，有 `$f \left(n\right) = \Theta \left(g \left(n\right)\right)$`，当且仅当 `$f \left(n\right) = O \left(g \left(n\right)\right)$` 且 `$f \left(n\right) = \Omega \left(g \left(n\right)\right)$`。
-{{% /admonition %}}
+{{< /admonition >}}
 
 - **`$o$` 记号**
 
@@ -312,9 +312,9 @@ Floyd-Warshall 算法的求解伪代码如下所示：
 \end{algorithm}
 {{< /pseudocode >}}
 
-{{% admonition %}}
+{{< admonition >}}
 文章部分内容参考了 Thomas H. Cormen 等人的《算法导论》
-{{% /admonition %}}
+{{< /admonition >}}
 
 [^wikipedia-computational-complexity-theory]: <https://zh.wikipedia.org/zh/计算复杂性理论>
 

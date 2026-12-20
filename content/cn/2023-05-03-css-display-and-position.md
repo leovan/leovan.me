@@ -95,9 +95,9 @@ CSS 中的布局 `display` 和定位 `position` 可以说是两个最基本的�
 
 ### 弹性布局
 
-{{% admonition %}}
+{{< admonition >}}
 本节内容主要参考自：[A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-{{% /admonition %}}
+{{< /admonition >}}
 
 **弹性布局**（Flexbox Layout，Flexible Box Layout） 旨在提供一种更加有效的方式来布局、对齐和分配容器中元素之间的空间，即使元素的大小是未知或动态的，这也就是称为“弹性”的原因。
 
@@ -205,9 +205,9 @@ CSS 中的布局 `display` 和定位 `position` 可以说是两个最基本的�
 
 该属性用于设置当交叉轴上有额外的空间时容器多行的内部对齐方式，类似 `justify-content` 设置主轴上子元素的对齐方式。
 
-{{% admonition type="warning" title="" %}}
+{{< admonition type="warning" title="" >}}
 该属性仅对包含多行子元素的容器有效。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ```css
 .container {
@@ -315,9 +315,9 @@ CSS 中的布局 `display` 和定位 `position` 可以说是两个最基本的�
 
 ### 网格布局
 
-{{% admonition %}}
+{{< admonition >}}
 本节内容主要参考自：[A Complete Guide to CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
-{{% /admonition %}}
+{{< /admonition >}}
 
 **网格布局**（Grid Layout）是一种基于网格的布局系统，相比于沿轴线 **一维布局** 的弹性布局，网格布局可以看做是一种 **二维布局**。
 
@@ -1280,9 +1280,9 @@ CSS 中的布局 `display` 和定位 `position` 可以说是两个最基本的�
 
 ## 定位
 
-{{% admonition %}}
+{{< admonition >}}
 本节内容主要参考自：[定位技术](https://developer.mozilla.org/zh-CN/docs/Learn/CSS/CSS_layout/Introduction#%E5%AE%9A%E4%BD%8D%E6%8A%80%E6%9C%AF)
-{{% /admonition %}}
+{{< /admonition >}}
 
 定位允许我们将一个元素放置在网页的指定位置上。定位并非是一种用来做主要布局的方式，而是一种用于微调布局的手段。通过 `position` 属性在特定的布局中修改元素的定位方式，该属性有 `static`、`relative`、`fixed`、`absolute` 和 `sticky` 共 5 种可选值。
 

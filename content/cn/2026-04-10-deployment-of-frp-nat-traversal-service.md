@@ -29,9 +29,9 @@ frp 是一款高性能的反向代理应用，专注于内网穿透。它支持�
 | 服务端 | 外网服务器系统 | Ubuntu 24.04  |
 | 客户端 | 内网路由器系统 | OpenWRT 24.10 |
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 将后续命令中的 `example.com` 替换为实际域名。
-{{% /admonition %}}
+{{< /admonition >}}
 
 # 证书申请
 
@@ -107,9 +107,9 @@ acme.sh --issue --dns dns_ali -d example.com -d *.example.com
 
 # frp 配置
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 将后续命令中的 `/path/to` 替换为对应文件的实际路径，将 `xxx` 替换为实际内容。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ## 服务端
 
@@ -140,9 +140,9 @@ log.level = "info"
 log.maxDays = 3
 ```
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 请确保将上述配置中的端口针对 `0.0.0.0/0` 关闭防火墙拦截。
-{{% /admonition %}}
+{{< /admonition >}}
 
 在 `/etc/systemd/system` 路径创建 `frps.service` 服务，配置内容如下：
 
@@ -223,9 +223,9 @@ sudo systemctl restart nginx
 
 ## 客户端
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 将后续命令中的 `x.x.x.x` 替换为本地服务对应的 IP 地址。
-{{% /admonition %}}
+{{< /admonition >}}
 
 在客户端创建 `frp` 目录，配置 `frpc.toml` 文件参数如下，更多参数设置请参阅 [frp 文档](https://gofrp.org/zh-cn/docs/)：
 
@@ -334,9 +334,9 @@ chmod +x /etc/init.d/frpc
 
 ## SSH
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 请先在本地机器上安装 `socat` 工具。
-{{% /admonition %}}
+{{< /admonition >}}
 
 此时，通过如下命令即可实现访问内网 IP 地址 `x.x.x.x` 在端口 `22` 上的 SSH 服务：
 

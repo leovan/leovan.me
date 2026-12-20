@@ -26,9 +26,9 @@ tags:
 | Redis      | redis:8                      | 8       |
 | Synapse    | matrixdotorg/synapse:latest  | 1.151.0 |
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 将后续命令中的 `example.com` 替换为实际域名。
-{{% /admonition %}}
+{{< /admonition >}}
 
 # 准备工作
 
@@ -163,9 +163,9 @@ docker run -d \
 
 # 中文搜索
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 如果不需要中文搜索服务，可跳过本节。
-{{% /admonition %}}
+{{< /admonition >}}
 
 在 PostgreSQL 数据中运行如下 SQL 安装 zhparser 扩展并配置中文搜索：
 
@@ -218,15 +218,15 @@ docker run -d \
   matrixdotorg/synapse:latest
 ```
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 更新 Synapse 版本后，请注意原始 [`search.py`](https://github.com/element-hq/synapse/blob/develop/synapse/storage/databases/main/search.py) 是否发生变化，如有则需要重新修改支持中文的 `search.py`。同时请注意 [`Dockerfile`](https://github.com/element-hq/synapse/blob/develop/docker/Dockerfile) 中镜像基于的系统环境和 Python 版本是否发生变化，如有则需要对应调整将修改后 `search.py` 文件的映射路径。
-{{% /admonition %}}
+{{< /admonition >}}
 
 # 发现服务
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 如果希望使用主域名 `example.com` 成为 Matrix 服务域名（例如：`@user:example.com`），则需要配置发现服务。如果希望使用子域名 `matrix-homeserver.example.com` 成为 Matrix 服务域名（例如：`@user:matrix-homeserver.example.com`），则可以跳过本节。
-{{% /admonition %}}
+{{< /admonition >}}
 
 发现服务是 Matrix 网络发现服务器位置的一种方式。因为实际服务运行在子域名 `matrix-homeserver.example.com` 上，需要让其他服务器和客户端知道我们使用主域名，因此需要提供 `/.well-known/matrix` 信息。因此需要将 `https://example.com/.well-known/matrix` 映射到 `https://matrix-homeserver.example.com/.well-known/matrix`，相关细节请参考[官方文档](https://element-hq.github.io/synapse/latest/delegate.html)。
 

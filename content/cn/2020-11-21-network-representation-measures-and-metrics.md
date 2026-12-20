@@ -156,9 +156,9 @@ images:
   - /images/cn/2020-11-21-network-representation-measures-and-metrics/centrality-measures.png
 ---
 
-{{% admonition %}}
+{{< admonition >}}
 本文为[《复杂网络系列》](/categories/复杂网络/)文章，本文内容主要参考自：《网络科学引论》
-{{% /admonition %}}
+{{< /admonition >}}
 
 **网络**（network）也称为**图**（graph），是一个由多个**顶点**（vertex）及连接顶点的**边**（edge）组成的集合。在网络中，我们通常用 `$n$` 表示顶点的数目，用 `$m$` 表示边的数目。在大多数网络中两个顶点之间都只有一条边，极少数情况下，两个顶点之间有多条边，称之为**重边**（multiedge）。在极特殊情况下，还会存在连接到顶点自身的边，称之为**自边**（self-edge）。既没有自边也没有重边的图称之为**简单网络**（simple network）或**简单图**（simple graph），存在重边的网络称之为**重图**（multigraph）。相关概念示例如下：
 
@@ -192,9 +192,9 @@ $$`
 
 **有向网络**（directed network）或**有向图**（directed graph）有时简称为 digraph，在这类网络中，每条边都有方向，从一个顶点指向另一个顶点，称之为**有向边**（directed edge）。
 
-{{% admonition type="tip" title="" %}}
+{{< admonition type="tip" title="" >}}
 有向网络的邻接矩阵中元素 `$A_{ij} = 1$` 时表示存在从顶点 `$j$` 到顶点 `$i$` 的边。虽然表示方法有些出人意料，但在数据计算上会带来极大的方便。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ### 超图
 

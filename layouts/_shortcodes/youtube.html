@@ -79,18 +79,18 @@
   {{- end }}
   {{- $referrerpolicy := "strict-origin-when-cross-origin" }}
 
-  {{- /* Render. */}}
-  <div
-    {{- with $class }} class="{{ . }}" {{- end }}
-    {{- with $divStyle }} style="{{ . | safeCSS }}" {{- end }}
-  >
-    <iframe
-      {{- with $iframeAllowList }} allow="{{ . }}" {{- end }}
-      {{- with $loading }} loading="{{ . }}" {{- end }}
-      {{- with $referrerpolicy }} referrerpolicy="{{ . }}" {{- end }}
-      {{- with $src }} src="{{ . }}" {{- end }}
-      {{- with $iframeStyle }} style="{{ . | safeCSS }}" {{- end }}
-      {{- with $title }} title="{{ . }}" {{- end }}
-    ></iframe>
-  </div>
-{{- end }}
+  {{- /* Render. */ -}}
+<div
+  {{- with $class }} class="{{ . }}" {{- end }}
+  {{- with $divStyle }} style="{{ . | safeCSS }}" {{- end }}
+>
+  <iframe
+    {{- with $iframeAllowList }} allow="{{ . }}" {{- end }}
+    {{- with $loading }} loading="{{ . }}" {{- end }}
+    {{- with $referrerpolicy }} referrerpolicy="{{ . }}" {{- end }}
+    {{- with $src }} src="{{ . }}" {{- end }}
+    {{- with $iframeStyle }} style="{{ . | safeCSS }}" {{- end }}
+    {{- with $title }} title="{{ . }}" {{- end }}
+  ></iframe>
+</div>
+{{- end -}}

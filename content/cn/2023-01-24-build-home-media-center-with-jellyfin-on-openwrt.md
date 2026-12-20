@@ -335,9 +335,9 @@ docker run -d \
 
 ![](/images/cn/2023-01-24-build-home-media-center-with-jellyfin-on-openwrt/jellyfin-hardware-acceleration.png)
 
-{{% admonition type="tip" title="" %}}
+{{< admonition type="tip" title="" >}}
 根据[官方文档](https://jellyfin.org/docs/general/administration/hardware-acceleration/#intel-gen9-and-gen11-igpus)说明，针对部分 CPU（例如：N5105）需要勾选 `启用低电压模式的 Intel H.264 硬件编码器`以确保硬件加速正常工作。
-{{% /admonition %}}
+{{< /admonition >}}
 
 在 `服务器 > 播放` 菜单中，勾选 `启用备用字体`，将 `备用字体文件路径` 设置为 `/usr/local/share/fonts`。
 
@@ -396,15 +396,15 @@ docker run -d \
 
 根据向导进行配置，设置中文界面后需要重启容器生效。
 
-{{% admonition type="warning" title="" %}}
+{{< admonition type="warning" title="" >}}
 PT 用户注意，**不要**开启任何自动重命名，**不要**将 NFO 保存为与媒体文件相同的文件名，避免覆盖原始内容从而导致做种错误。
-{{% /admonition %}}
+{{< /admonition >}}
 
 根据个人喜好配置好 TMM 后即可对媒体文件进行刮削了，在此不再详细展开刮削过程。由于原始文件的命名可能导致自动获取的信息有误，因此建议对每一个媒体文件刮削结果进行人工复核。
 
-{{% admonition type="tip" title="" %}}
+{{< admonition type="tip" title="" >}}
 Docker 版本 TMM 不支持输入中文，在通过 `Clipboard` 内外传输剪切板时中文也会出现乱码，且目前暂时无法修复。
-{{% /admonition %}}
+{{< /admonition >}}
 
 4.0 之后版本的 TMM 免费版不再支持自动下载字幕，由于 TMM 采用 [Open Subtitles](https://www.opensubtitles.org/)，对于有需要双语字幕和特效字幕的同学并不友好。建议还是自行手动下载字幕并放置在媒体文件中，在此提供几个不错的字幕下载网站：
 

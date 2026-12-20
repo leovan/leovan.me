@@ -75,13 +75,13 @@ tags:
 
 相比操作证书，无线电台执照简陋了不少，就是一张纸，所以可以去淘宝买一个保护套装上。此时你就得到了正式的呼号，现在就可以打开对讲机，开始你的第一次联通了：
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 
 **CQ, CQ, CQ, this is BD1CZP. BRAVO, DELTA, ONE, CHARLIE, ZULU, PAPA. BRAVO, DELTA, ONE, CHARLIE, ZULU, PAPA. Calling CQ and standing by.**
 
 **CQ，CQ，CQ，这里是 BD1CZP。BRAVO，DELTA，ONE，CHARLIE，ZULU，PAPA。BRAVO，DELTA，ONE，CHARLIE，ZULU，PAPA。呼叫 CQ 并等待回答。**
 
-{{% /admonition %}}
+{{< /admonition >}}
 
 我的呼号是 **BD1CZP**。翻阅了下资料，我国的呼号由 4 部分构成：
 

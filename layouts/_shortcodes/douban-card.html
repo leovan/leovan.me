@@ -1,11 +1,11 @@
-{{- if not ($.Page.Store.Get "shortcode-douban-card") }}
-  {{- .Page.Store.Add "shortcode-douban-card" 1 }}
-  <link
-    rel="stylesheet"
-    type="text/css"
-    href="/css/_shortcodes/douban-card.css"
-  />
-{{- end }}
+{{- if not ($.Page.Store.Get "shortcode-douban-card") -}}
+{{- .Page.Store.Add "shortcode-douban-card" 1 -}}
+<link
+  rel="stylesheet"
+  type="text/css"
+  href="/css/_shortcodes/douban-card.css"
+/>
+{{- end -}}
 
 
 <div

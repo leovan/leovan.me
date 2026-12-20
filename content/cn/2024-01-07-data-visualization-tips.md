@@ -36,9 +36,9 @@ images:
   - /images/cn/2024-01-07-data-visualization-tips/ant-vision-font.png
 ---
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 文本主要面向不同格式文档（HTML、PDF、Word）的动态生成，秉承规范、统一和实用的理念总结数据可视化过程中的相关问题，不过度涉及数据可视化本身细节。
-{{% /admonition %}}
+{{< /admonition >}}
 
 一画胜千言（A picture is worth a thousand words）是我个人很推崇的一个指引，不过前提是这得是一张「好图」，否则容易过犹不及。
 

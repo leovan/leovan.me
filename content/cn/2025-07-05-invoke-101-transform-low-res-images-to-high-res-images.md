@@ -21,9 +21,9 @@ tags:
   - Structure
 ---
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 本节将介绍如何将一张低分辨率的图片转换成一张高分辨率高质量的图片。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< tab id="video" >}}
 

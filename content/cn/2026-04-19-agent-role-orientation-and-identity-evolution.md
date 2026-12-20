@@ -25,7 +25,7 @@ tags:
 
 我搜集了互联网上对于智能体的定义：
 
-{{% admonition type="info" title="智能体（Agent）" %}}
+{{< admonition type="info" title="智能体（Agent）" >}}
 智能体指一个可以观察周遭环境并作出行动以达到目标并且可以通过机器学习以及获取知识来提升自身性能的自主实体。{{< right-align >}}—— 维基百科{{</ right-align >}}
 
 智能体是一种接收输入、解读输入，然后代表用户（无论是人类还是其他智能体）规划和执行操作的系统。{{< right-align >}}—— web.dev{{</ right-align >}}
@@ -33,7 +33,7 @@ tags:
 AI 智能体是使用 AI 来实现目标并代表用户完成任务的软件系统。其表现出了推理、规划和记忆能力，并且具有一定的自主性，能够自主学习、适应和做出决定。{{< right-align >}}—— Google Cloud{{</ right-align >}}
 
 智能体是一个系统，它利用人工智能模型与环境交互，以实现用户定义的目标。它结合推理、规划和动作执行（通常通过外部工具）来完成任务。{{< right-align >}}—— Hugging Face{{</ right-align >}}
-{{% /admonition %}}
+{{< /admonition >}}
 
 如 ReAct 框架 [^yao2022react] 所述，智能体的主要特点如下：
 
@@ -105,8 +105,8 @@ AI 智能体是使用 AI 来实现目标并代表用户完成任务的软件系�
 
 我认为我们目前正处于 L3 至 L4 之间的一个地带，我相信在不久的将来我们可以突破 L4 迈入 L5。我希望 AI 会一直是为人所用，而不希望如[之前博客](/cn/2026/03/forces-and-relations-of-production-in-ai-era/)所描述的人类成为 AI 的奴隶。引用一下[阿西莫夫](https://zh.wikipedia.org/wiki/艾萨克·阿西莫夫)的[机器人三定律](https://zh.wikipedia.org/wiki/机器人三定律)，希望在生产力高速发展的同时我们也可以更多的关注一下 AI 可能引起的一系列社会和伦理问题。
 
-{{% admonition type="info" title="机器人三定律" %}}
+{{< admonition type="info" title="机器人三定律" >}}
 1. 机器人不得伤害人类，或坐视人类受到伤害。
 2. 除非违背第一法则，机器人必须服从人类的命令。
 3. 在不违背第一及第二法则下，机器人必须保护自己。
-{{% /admonition %}}
+{{< /admonition >}}

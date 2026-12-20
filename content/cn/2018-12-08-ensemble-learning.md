@@ -509,9 +509,9 @@ $$`
 
 上述贪婪 (Greedy) 的做法的问题在于存在目标泄露 (Target Leakage)，即特征 `$\hat{x}_k^i$` 是通过 `$\mathbf{x}_k$` 的目标 `$y_k$` 计算所得。这会导致条件偏移 (Conditional Shift) 的问题 [^zhang2013domain]，即 `$\hat{x}^i \ | \ y$` 的分布在训练集和测试集上不同。因此在计算 TS 时需要满足如下特性：
 
-{{% admonition title="**特性 1**" no-icon=true %}}
+{{< admonition title="**特性 1**" no-icon=true >}}
 `$\mathbb{E} \left(\hat{x}^i \ | \ y = v\right) = \mathbb{E} \left(\hat{x}_k^i \ | \ y_k = v\right)$`，其中 `$\left(x_k, y_k\right)$` 为第 `$k$` 个训练样本。
-{{% /admonition %}}
+{{< /admonition >}}
 
 一种修正方法是在计算 TS 时使用排除掉 `$\mathbf{x}_k$` 的一个子集，令 `$\mathcal{D}_k \subset \mathcal{D} \setminus \left\{\mathbf{x}_k\right\}$`，有：
 
@@ -523,9 +523,9 @@ $$`
 
 另一种方法是将训练集划分为两部分 `$\mathcal{D} = \hat{\mathcal{D}}_0 \sqcup \hat{\mathcal{D}_1}$`，利用 `$\mathcal{D}_k = \hat{\mathcal{D}}_0$` 计算 TS，利用 `$\hat{\mathcal{D}_1}$` 进行训练。虽然满足了 **特性 1**，但是这会导致计算 TS 和用于训练的数据均显著减少，因此还需要满足另一个特性：
 
-{{% admonition title="**特性 2**" no-icon=true %}}
+{{< admonition title="**特性 2**" no-icon=true >}}
 有效地利用所有的训练数据计算 TS 和训练模型。
-{{% /admonition %}}
+{{< /admonition >}}
 
 - Leave-one-out TS
 

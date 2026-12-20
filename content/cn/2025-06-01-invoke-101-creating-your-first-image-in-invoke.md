@@ -21,9 +21,9 @@ tags:
   - Juggernaut XL
 ---
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 本节将展示如何使用 Invoke 创作你的第一张图片。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< tab id="video" >}}
 

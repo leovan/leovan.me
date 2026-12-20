@@ -132,7 +132,7 @@ pseudocodeVersion = "latest"
 swiperVersion = "14.5.0"
 tippyVersion = "6.3.7"
 vanillaBackToTopVersion = "latest"
-videojsVersion = "10.9.0"
+videojsVersion = "10.10.0"
 
 jsdelivrMirror = "https://cdn.jsdmirror.com"
 metingApi = "https://met.liiiu.cn/meting/api?server=:server&type=:type&id=:id&auth=:auth&r=:r"

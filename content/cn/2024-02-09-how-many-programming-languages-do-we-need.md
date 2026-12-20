@@ -97,9 +97,9 @@ Python 此时就真的很难插入一脚了，不过话无绝对，基于 WebAss
 
 综上所述，作为数据科学工作的从业者，我将以并将长期以如下四句作为我编程语言选择的重要指导方针：
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 人生苦短，我用 <i class="icon icon-python"></i> Python。  
 想要甜些，得上 <i class="icon icon-javascript"></i> JavaScript / <i class="icon icon-typescript"></i> TypeScript。  
 开心的话，就用 <i class="icon icon-r"></i> R。  
 再想更屌，恶补 <i class="icon icon-rust"></i> Rust。
-{{% /admonition %}}
+{{< /admonition >}}

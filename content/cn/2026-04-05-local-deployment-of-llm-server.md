@@ -127,17 +127,17 @@ ollama run <模型名称>
 {{% /tab-item %}}
 {{< /tab >}}
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 ollama 默认会选择最适合的运行库，如果需要切换可以手动指定 LLM 运行库，运行如下命令表示使用 CPU 进行推理：
 
 ```plain
 OLLAMA_LLM_LIBRARY="cpu_avx2" ollama serve <模型名称>
 ```
-{{% /admonition %}}
+{{< /admonition >}}
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 在 Settings 中将 Context length 设置为最大值，以确保在后续使用过程中不会因上下文长度不足而导致效果下降。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< tab id="ollama-settings" >}}
 {{% tab-item label="<i class='icon icon-macos'></i> macOS" %}}
@@ -230,9 +230,9 @@ irm https://lmstudio.ai/install.ps1 | iex
 {{% /tab-item %}}
 {{< /tab >}}
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 在 Settings - Model Defaults 中将 Default Context Length 设置为 Model Maximum，以确保在后续使用过程中不会因上下文长度不足而导致效果下降。
-{{% /admonition %}}
+{{< /admonition >}}
 
 打开 LM Studio 主页面，选择对应的模型，即可开始对话：
 
@@ -289,9 +289,9 @@ iwr -Uri http://127.0.0.1:1234/v1/chat/completions `
 
 推荐从 [oMLX](https://omlx.ai/) 官网下载安装包，并运行安装 oMLX。安装完毕后启动，并从 macOS 菜单栏或 Windows 系统托盘单击 oMLX 图标，选择 `Start Server` 启动服务。待服务启动后，单击 `Admin Panel` 从浏览器打开管理面板，初次登录需要设置 API Key。在 Models - Downloader 中可以直接从 Hugging Face 和 ModelScope 模型仓库下载模型。
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 建议国内用户切换至 ModelScope 标签，复制上文 ModelScope 模型连接的尾部（例如：`mlx-community/gemma-4-31b-it-nvfp4`）至 REPOSITORY ID 中下载模型。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< figure src="/images/cn/2026-04-05-local-deployment-of-llm-server/omlx-admin-panel-models-downloader.avif" large-max-width="800px" >}}
 
@@ -299,9 +299,9 @@ iwr -Uri http://127.0.0.1:1234/v1/chat/completions `
 
 {{< figure src="/images/cn/2026-04-05-local-deployment-of-llm-server/omlx-admin-panel-settings-model-settings.avif" large-max-width="800px" >}}
 
-{{% admonition type="warning" title="注意" %}}
+{{< admonition type="warning" title="注意" >}}
 在 Settings - Global Settings 中将 Max Context Window 和 Max Tokens 设置为合适的值，以确保在后续使用过程中不会因上下文长度不足而导致效果下降。
-{{% /admonition %}}
+{{< /admonition >}}
 
 单击 Chat 进入对话页面，选择对应的模型，即可开始对话：
 
@@ -328,9 +328,9 @@ curl http://127.0.0.1:8000/v1/chat/completions \
 
 {{< admonition type="info" title="建议 macOS 系统生产使用" />}}
 
-{{% admonition type="tip" title="提示" %}}
+{{< admonition type="tip" title="提示" >}}
 vllm 官方仅支持 macOS 和 Linux 系统，暂无 GUI 界面。在此以 macOS 系统为例进行安装。
-{{% /admonition %}}
+{{< /admonition >}}
 
 在 macOS 系统上，使用 vllm-metal 库安装 vllm 服务，运行如下命令：
 

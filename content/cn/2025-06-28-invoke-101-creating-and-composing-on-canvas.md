@@ -23,9 +23,9 @@ tags:
   - Inpaint Mask
 ---
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 本节将介绍在使用画布进行创建和组合生成新的图片的过程中使用到的核心工具。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< tab id="video" >}}
 

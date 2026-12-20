@@ -74,23 +74,23 @@ tags:
 
 所以想要节省 Token，核心就是做好上下文管理，管得太紧（缺少必要的信息）效果就会大打折扣，管得太松（无用的信息太多）不单单是费钱效果也可能会受到影响。结合上下文管理，如下给到不同视角的一些节省 Token 的技巧和建议：
 
-{{% admonition type="tip" title="记忆管理" %}}
+{{< admonition type="tip" title="记忆管理" >}}
 OpenClaw 采用 Markdown 文件的方式[管理记忆](https://docs.openclaw.ai/concepts/memory)。除了定期和手动（`/compact`）的记忆压缩外，最新版本的 OpenClaw 还[引入](https://docs.openclaw.ai/concepts/memory-qmd)了 [QMD](https://github.com/tobi/qmd) 记忆引擎。个人理解 QMD 本质上属于 RAG，通过 QMD 可以将相关的记忆放入上下文，而非全部，此时此刻 [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) 和 RAG 不就又胜利会师了吗。
 
 {{< right-align >}}_平台已经把心替你操了，你无须再做什么操作_ 🥳{{</ right-align >}}
-{{% /admonition %}}
+{{< /admonition >}}
 
-{{% admonition type="tip" title="明确需求" %}}
+{{< admonition type="tip" title="明确需求" >}}
 写 Prompt 和沟通一样，是一门艺术。有些场景需要模糊些，例如探索性分析，模型可能会给到你意想不到的结果。但当需求明确的时候，准确的需求描述可以让智能体少很多弯路。需求一次性说完整，比一轮一轮的挤牙膏式会少消耗不少 Token。
 
 {{< right-align >}}_别学某些芯片厂，总是挤牙膏_ 😂{{</ right-align >}}
-{{% /admonition %}}
+{{< /admonition >}}
 
-{{% admonition type="tip" title="控制输出" %}}
+{{< admonition type="tip" title="控制输出" >}}
 输出比输入贵上个 5-10 倍，告诉 AI 你要什么，不要让它自由发挥。以及最后那一句“我真的太棒了！”的情绪价值属实大可不必。❌：帮我分析一下这篇文章。✅：分析一下这篇文章，用一百个字总结核心内容。
 
 {{< right-align >}}_严重怀疑服务商在 LLM 里写死了一条指令：多说些，我好多赚点儿_ 🤑{{</ right-align >}}
-{{% /admonition %}}
+{{< /admonition >}}
 
 以上是几点通用的技巧和建议。在更多细分的场景（例如：编码）会有更多的实用技巧，在此不再一一展开，可以参考如下文章：
 

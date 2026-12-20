@@ -342,13 +342,13 @@ Alibaba Fusion Design 希望构建一套提升设计与开发之间 UI 构建效
 
 交互界面通常需要使用说明或提示文案来指导用户完成操作，大多数情况下都是使用第二人称，就像在与用户对话，从以用户为中心的角度上讲，建议保持谦逊、友善的语气，尽可能避免使用晦涩的专业术语，谨慎使用带有强烈情感属性的感叹号，或过于口语化的语言。另外，语气的拿捏也将直接影响到与用户的距离感，以及当下的应景度。
 
-{{% admonition type="success" %}}
+{{< admonition type="success" >}}
 **正确示例**：使用检索可以快速搜索任务。
-{{% /admonition %}}
+{{< /admonition >}}
 
-{{% admonition type="danger" %}}
+{{< admonition type="danger" >}}
 **不良示例**：你一定会爱上方便快捷的检索功能！
-{{% /admonition %}}
+{{< /admonition >}}
 
 ### 语速
 

@@ -47,9 +47,9 @@ images:
 
 Opwnert 使用 [uHTTPd](https://openwrt.org/docs/guide-user/services/webserver/http.uhttpd) 作为默认的 Web 服务器。正如官网上说的，这是一个轻量极了的 Web 服务器，以至于不支持反向代理。
 
-{{% admonition type="warning" title="" %}}
+{{< admonition type="warning" title="" >}}
 那就安装一个 Nginx 吧，不是说不行，只是 Nginx 和 uHTTPd 存在冲突，你需要把路由器的 LuCI 也切换到 Nginx 上，麻烦不说，后续如果有更新还有可能又会变回 uHTTPd。自己搞了下，差点登录不进去 Web 页面，遂放弃。
-{{% /admonition %}}
+{{< /admonition >}}
 
 但这不影响我们先把路由器的域名 `router.leovan.dev` 映射到 `192.168.100.1` 上先用起来。
 
@@ -213,6 +213,6 @@ export SYNO_USE_TEMP_ADMIN=1
 
 可以看出通过 `nas.leovan.dev` 域名进行访问已经实现了 HTTPS 安全访问。
 
-{{% admonition type="tip" title="" %}}
+{{< admonition type="tip" title="" >}}
 针对局域网其它机器上的 Web 服务，可以先将域名解析到群晖的 IP 上，再利用群晖的反向代理转发到对应机器的 Web 服务上。对于非 Web 服务，将域名直接解析到对应的机器上即可。
-{{% /admonition %}}
+{{< /admonition >}}

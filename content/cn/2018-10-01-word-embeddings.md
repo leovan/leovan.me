@@ -528,9 +528,9 @@ $$`
 p_{NEG} \left(w\right) = \dfrac{\left(\#w\right)^{0.75}}{\sum_{u \in \mathcal{D}}{\left(\#u\right)^{0.75}}}
 $$`
 
-{{% admonition %}}
+{{< admonition >}}
 本节内容参考了 licstar 的 [博客](http://licstar.net/archives/328) 和 peghoty 的 [博客](https://www.cnblogs.com/peghoty/p/3857839.html)。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ## 其他 Embedding 方法
 

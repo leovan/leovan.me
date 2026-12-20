@@ -38,9 +38,9 @@ tags:
   - Regional Guidance
 ---
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 本节将介绍如何使用控制层和指示来精确控制图片的生成。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< tab id="video" >}}
 

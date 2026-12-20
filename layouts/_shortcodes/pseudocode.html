@@ -1,11 +1,11 @@
-{{- if not ($.Page.Store.Get "shortcode-pseudocode") }}
-  {{- $.Page.Store.Set "shortcode-pseudocode" 1 }}
-  <link
-    rel="stylesheet"
-    type="text/css"
-    href="/css/_shortcodes/pseudocode.css"
-  />
-{{- end }}
+{{- if not ($.Page.Store.Get "shortcode-pseudocode") -}}
+{{- $.Page.Store.Set "shortcode-pseudocode" 1 -}}
+<link
+  rel="stylesheet"
+  type="text/css"
+  href="/css/_shortcodes/pseudocode.css"
+/>
+{{- end -}}
 
 
 <div>

@@ -1,7 +1,7 @@
-{{- if not ($.Page.Store.Get "shortcode-tab") }}
-  {{- $.Page.Store.Add "shortcode-tab" 1 }}
-  <link rel="stylesheet" type="text/css" href="/css/_shortcodes/tab.css" />
-{{- end }}
+{{- if not ($.Page.Store.Get "shortcode-tab") -}}
+{{- $.Page.Store.Add "shortcode-tab" 1 -}}
+<link rel="stylesheet" type="text/css" href="/css/_shortcodes/tab.css" />
+{{- end -}}
 
 {{- with .Inner }}{{/* don't do anything, just call it */}}{{- end }}
 {{- $tabId := .Get "id" | default time.Now.UnixMicro }}

@@ -18,9 +18,9 @@ images:
   - /images/cn/2018-10-19-serving-models-with-flask-and-gae/model-serving.png
 ---
 
-{{% admonition %}}
+{{< admonition >}}
 本文的配套代码请参见 [这里](https://github.com/leovan/model-serving-demo)，建议配合代码阅读本文。
-{{% /admonition %}}
+{{< /admonition >}}
 
 ## 模型部署和服务调用
 
@@ -423,8 +423,8 @@ gcloud app deploy --project [YOUR_PROJECT_ID]
 
 部署后的 GAE 服务使用了其自带的域名 `appspot.com`。如果你拥有自己的域名，可以根据官方文档 [设置自己的域名](https://cloud.google.com/appengine/docs/standard/python3/mapping-custom-domains) 并 [开启 SSL](https://cloud.google.com/appengine/docs/standard/python3/secURLng-custom-domains-with-ssl)。
 
-{{% admonition %}}
+{{< admonition >}}
 本文部分内容参考了 Genthial 的博客 [Serving a model with Flask](https://guillaumegenthial.github.io/serving.html) 和阮一峰的博客 [理解RESTful架构](https://www.ruanyifeng.com/blog/2011/09/restful.html) 和 [RESTful API 设计指南](https://www.ruanyifeng.com/blog/2014/05/restful_api.html)。
-{{% /admonition %}}
+{{< /admonition >}}
 
 [^fielding2000architectural]: Fielding, Roy T., and Richard N. Taylor. _Architectural styles and the design of network-based software architectures._ Vol. 7. Doctoral dissertation: University of California, Irvine, 2000.

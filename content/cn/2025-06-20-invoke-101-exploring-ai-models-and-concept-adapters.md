@@ -22,9 +22,9 @@ tags:
   - Pixel Art XL
 ---
 
-{{% admonition type="tip" %}}
+{{< admonition type="tip" >}}
 本节将介绍图片生成使用到的 AI 模型和概念适配器，我们将讨论提示词和模型的训练方式是如何最终决定提示词对生成图片的有效性。
-{{% /admonition %}}
+{{< /admonition >}}
 
 {{< tab id="video" >}}
 
